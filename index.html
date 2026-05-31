@@ -1,0 +1,502 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Melocotones Salká Co., productos derivados del melocotón inspirados en Salcajá, Quetzaltenango.">
+  <title>Melocotones Salká Co.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIINfQ2ATbJe48h0LVb4phQce8PrVMStKkQ=" crossorigin="">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header" id="top">
+    <nav class="navbar">
+      <a class="brand" href="#inicio" aria-label="Ir al inicio">
+        <span class="brand-mark">S</span>
+        <span>Melocotones Salká Co.</span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-label="Abrir menú" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <ul class="nav-menu">
+        <li><a href="#inicio">Inicio</a></li>
+        <li><a href="#empresa">Empresa</a></li>
+        <li><a href="#salcaja">Salcajá</a></li>
+        <li><a href="#productos">Productos</a></li>
+        <li><a href="#produccion">Producción</a></li>
+        <li><a href="#beneficios">Beneficios</a></li>
+        <li><a href="#competidores">Competidores</a></li>
+        <li><a href="#buyer">Buyer Persona</a></li>
+        <li><a href="#exportacion">Exportación</a></li>
+        <li><a href="#ubicaciones">Ubicaciones</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section" id="inicio">
+      <div class="hero-bg" aria-hidden="true"></div>
+      <div class="hero-content reveal">
+        <div class="logo-stage">
+          <img src="img/L1.png" alt="Logo de Melocotones Salká Co." class="hero-logo">
+          <div class="image-fallback">Logo Salká</div>
+        </div>
+        <p class="eyebrow">Inspirado en Salcajá, Quetzaltenango</p>
+        <h1>Melocotones Salká Co.</h1>
+        <p class="hero-phrase">Sabor de Salcajá en cada frasco.</p>
+        <p class="hero-copy">
+          Transformamos el melocotón en productos de calidad, con identidad local,
+          buena presentación y sabor tradicional.
+        </p>
+        <div class="hero-actions">
+          <a href="#productos" class="btn btn-primary">Ver productos</a>
+          <a href="#empresa" class="btn btn-outline">Conocer nuestra historia</a>
+        </div>
+      </div>
+      <div class="hero-card reveal">
+        <span class="metric">4</span>
+        <p>productos principales entre jaleas y almíbares normales y premium.</p>
+      </div>
+    </section>
+
+    <section class="section" id="empresa">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Sobre la empresa</p>
+          <h2>¿Quiénes somos?</h2>
+          <p>
+            Melocotones Salká Co. nace como una empresa inspirada en el sabor, la tradición
+            y la identidad de Salcajá, Quetzaltenango. Elaboramos jaleas y melocotones en
+            almíbar con una imagen moderna, artesanal y confiable.
+          </p>
+        </div>
+
+        <div class="card-grid three">
+          <article class="feature-card reveal">
+            <span class="icon">M</span>
+            <h3>Misión</h3>
+            <p>Elaborar productos derivados del melocotón con calidad, buen sabor y presentación atractiva, usando materia prima seleccionada y procesos higiénicos.</p>
+          </article>
+          <article class="feature-card reveal">
+            <span class="icon">V</span>
+            <h3>Visión</h3>
+            <p>Ser una empresa reconocida por su calidad, imagen de marca y conexión con Salcajá, con alcance local, nacional y futuro potencial de exportación.</p>
+          </article>
+          <article class="feature-card reveal">
+            <span class="icon">C</span>
+            <h3>Compromiso</h3>
+            <p>Cuidar cada etapa del proceso, desde la selección del melocotón hasta el envasado final, con higiene, dedicación y responsabilidad.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section alt" id="salcaja">
+      <div class="container split">
+        <div class="reveal">
+          <p class="eyebrow">Origen e inspiración</p>
+          <h2>Salcajá</h2>
+          <p>
+            Salcajá es un municipio de Quetzaltenango, en el occidente de Guatemala.
+            Se reconoce por su clima templado-frío, historia, textiles típicos,
+            tradiciones y cercanía con zonas agrícolas.
+          </p>
+          <h3>¿Cómo reconocer Salcajá si estoy en otro país?</h3>
+          <p>
+            Puede identificarse como un municipio guatemalteco cercano a Quetzaltenango,
+            parte del altiplano occidental, con clima frío, cultura viva, historia e identidad local.
+          </p>
+        </div>
+        <div class="map-visual reveal">
+          <!-- Sustituye por img/salcaja.png o un mapa propio cuando esté disponible. -->
+          <img src="img/salcaja1.png" alt="Vista o mapa de Salcajá" class="floating-image">
+          <div class="image-fallback">Mapa / Salcajá</div>
+          <div class="zoom-path">
+            <span>Guatemala</span>
+            <span>Quetzaltenango</span>
+            <span>Salcajá</span>
+            <span>Salká Co.</span>
+          </div>
+        </div>
+      </div>
+      <div class="container">
+        <div class="mini-grid">
+          <div class="mini-card reveal"><strong>Ubicación</strong><span>Quetzaltenango, Guatemala</span></div>
+          <div class="mini-card reveal"><strong>Clima</strong><span>Templado-frío</span></div>
+          <div class="mini-card reveal"><strong>Cultura</strong><span>Textiles, tradiciones e historia</span></div>
+          <div class="mini-card reveal"><strong>Identidad</strong><span>Origen local y orgullo guatemalteco</span></div>
+          <div class="mini-card reveal"><strong>Marca</strong><span>Tradición, sabor y pertenencia</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="productos">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Catálogo</p>
+          <h2>Nuestros productos</h2>
+          <p>Cuatro presentaciones pensadas para consumo diario, regalos, eventos y momentos especiales.</p>
+        </div>
+
+        <div class="product-grid">
+          <article class="product-card reveal">
+            <div class="product-image"><img src="img/jalea1.png" alt="Jalea de melocotón versión normal"><span>Jalea normal</span></div>
+            <div class="product-body">
+              <p class="tag">Versión normal</p>
+              <h3>Jalea de melocotón</h3>
+              <p>Producto para consumo diario, con sabor tradicional, textura suave y presentación práctica.</p>
+              <ul><li>Sabor dulce y equilibrado</li><li>Textura suave</li><li>Ideal para desayunos</li><li>Precio accesible</li></ul>
+              <div class="product-actions">
+                <button class="product-more" type="button">Ver más</button>
+                <button class="order-button" type="button" data-product="Jalea de melocotón - Versión normal" data-price="35">Hacer pedido</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card premium reveal">
+            <div class="product-image"><img src="img/jaleapremium.png" alt="Jalea de melocotón versión premium"><span>Jalea premium</span></div>
+            <div class="product-body">
+              <p class="tag">Versión premium</p>
+              <h3>Jalea de melocotón</h3>
+              <p>Elaborada con mejor selección de fruta, textura más cuidada y presentación elegante.</p>
+              <ul><li>Mejor color y aroma</li><li>Textura más fina</li><li>Presentación premium</li><li>Ideal para regalos</li></ul>
+              <div class="product-actions">
+                <button class="product-more" type="button">Ver más</button>
+                <button class="order-button" type="button" data-product="Jalea de melocotón - Versión premium" data-price="55">Hacer pedido</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card reveal">
+            <div class="product-image"><img src="img/almibar.png" alt="Melocotones en almíbar versión normal"><span>Almíbar normal</span></div>
+            <div class="product-body">
+              <p class="tag">Versión normal</p>
+              <h3>Melocotones en almíbar</h3>
+              <p>Producto familiar y práctico, elaborado con fruta firme y almíbar balanceado.</p>
+              <ul><li>Uso familiar</li><li>Ideal para postres</li><li>Buen balance fruta-almíbar</li><li>Sabor tradicional</li></ul>
+              <div class="product-actions">
+                <button class="product-more" type="button">Ver más</button>
+                <button class="order-button" type="button" data-product="Melocotones en almíbar - Versión normal" data-price="48">Hacer pedido</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card premium reveal">
+            <div class="product-image"><img src="img/almibar2.png" alt="Melocotones en almíbar versión premium"><span>Almíbar premium</span></div>
+            <div class="product-body">
+              <p class="tag">Versión premium</p>
+              <h3>Melocotones en almíbar</h3>
+              <p>Frutas más uniformes, mejor presentación visual y mayor cuidado en el envasado.</p>
+              <ul><li>Fruta de mejor tamaño</li><li>Presentación elegante</li><li>Ocasiones especiales</li><li>Mayor percepción de calidad</li></ul>
+              <div class="product-actions">
+                <button class="product-more" type="button">Ver más</button>
+                <button class="order-button" type="button" data-product="Melocotones en almíbar - Versión premium" data-price="70">Hacer pedido</button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section alt" id="base-producto">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Base del producto</p>
+          <h2>La base de nuestros productos</h2>
+          <p>El melocotón, especialmente de pulpa amarilla, firme, dulce y aromática, se selecciona según el producto final.</p>
+        </div>
+        <div class="variety-grid">
+          <div class="variety reveal"><h3>Melocotón tipo Salcajá</h3><p>Pulpa amarilla, sabor dulce, buena firmeza y relación directa con la identidad de la marca.</p></div>
+          <div class="variety reveal"><h3>Melocotón amarillo</h3><p>Color atractivo, buen aroma y sabor agradable. Ideal para jaleas y almíbares.</p></div>
+          <div class="variety reveal"><h3>Melocotón firme</h3><p>Utilizado para almíbar porque conserva mejor su forma durante el proceso.</p></div>
+          <div class="variety reveal"><h3>Melocotón maduro</h3><p>Utilizado para jalea porque aporta mejor pulpa, aroma y sabor.</p></div>
+        </div>
+        <div class="table-wrap reveal">
+          <table>
+            <thead><tr><th>Producto</th><th>Tipo de melocotón</th><th>Motivo</th></tr></thead>
+            <tbody>
+              <tr><td>Jalea normal</td><td>Melocotón maduro sano</td><td>Buen sabor y aprovechamiento de pulpa</td></tr>
+              <tr><td>Jalea premium</td><td>Melocotón tipo Salcajá seleccionado</td><td>Mejor aroma, color y presentación</td></tr>
+              <tr><td>Almíbar normal</td><td>Melocotón firme</td><td>Resiste el proceso sin perder forma</td></tr>
+              <tr><td>Almíbar premium</td><td>Melocotón uniforme y de mejor tamaño</td><td>Mejor apariencia dentro del envase</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="produccion">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Producción</p>
+          <h2>Proceso de producción</h2>
+          <p>Una línea de trabajo limpia, ordenada y pensada para conservar sabor, textura y presentación.</p>
+        </div>
+        <div class="timeline">
+          <article class="timeline-item reveal"><span>1</span><h3>Selección</h3><p>Se escogen melocotones por tamaño, color, madurez, aroma y estado físico.</p></article>
+          <article class="timeline-item reveal"><span>2</span><h3>Lavado y preparación</h3><p>La fruta se lava, pela, corta o transforma en pulpa según el producto.</p></article>
+          <article class="timeline-item reveal"><span>3</span><h3>Elaboración</h3><p>Se controla cocción, textura de jalea y proporción entre fruta y almíbar.</p></article>
+          <article class="timeline-item reveal"><span>4</span><h3>Envasado</h3><p>El producto se coloca en envases limpios, se sella, etiqueta y almacena.</p></article>
+          <article class="timeline-item reveal"><span>5</span><h3>Control de calidad</h3><p>Se revisa fruta, limpieza, cocción, llenado, sellado, etiqueta y presentación final.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section alt" id="beneficios">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Nutrición y uso</p>
+          <h2>Beneficios del melocotón</h2>
+        </div>
+        <div class="benefit-grid">
+          <div class="benefit reveal"><strong>Aporta fibra</strong><span>Ayuda al funcionamiento digestivo.</span></div>
+          <div class="benefit reveal"><strong>Contiene agua</strong><span>Contribuye a la hidratación.</span></div>
+          <div class="benefit reveal"><strong>Vitaminas y minerales</strong><span>Forma parte de una alimentación equilibrada.</span></div>
+          <div class="benefit reveal"><strong>Antioxidantes naturales</strong><span>Ayudan a proteger las células del cuerpo.</span></div>
+          <div class="benefit reveal"><strong>Es versátil</strong><span>Puede consumirse fresco, en jalea, almíbar, postres o acompañamientos.</span></div>
+        </div>
+        <p class="note reveal">Nuestros productos como jaleas y almíbares deben consumirse con moderación por el azúcar añadido, pero son ideales para acompañamientos, postres y momentos especiales.</p>
+      </div>
+    </section>
+
+    <section class="section" id="buyer">
+      <div class="container split buyer-wrap">
+        <div class="persona-card reveal">
+          <div class="persona-avatar">MF</div>
+          <h2>María Fernanda López</h2>
+          <p>28 años · Quetzaltenango, Salcajá o Ciudad de Guatemala</p>
+          <span>Cliente ideal</span>
+        </div>
+        <div class="reveal">
+          <p class="eyebrow">Buyer Persona</p>
+          <h2>Nuestro cliente ideal</h2>
+          <p>Busca productos prácticos, bonitos, confiables y con buen sabor. Valora la presentación cuidada, la identidad local y la utilidad para el hogar.</p>
+          <div class="pill-list">
+            <span>Desayunos</span><span>Postres</span><span>Regalos</span><span>Calidad</span><span>Marca local</span><span>Sabor tradicional</span>
+          </div>
+          <p class="persona-product"><strong>Producto ideal:</strong> jalea normal para consumo diario y productos premium para regalos o eventos.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section alt" id="competidores">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Mercado</p>
+          <h2>Competidores reales</h2>
+          <p>Las marcas existentes ayudan a identificar oportunidades de diferenciación por origen, presentación, historia y calidad.</p>
+        </div>
+        <div class="table-wrap reveal">
+          <table>
+            <thead><tr><th>Marca</th><th>Producto</th><th>Tipo de competencia</th></tr></thead>
+            <tbody>
+              <tr><td>Lacima</td><td>Melocotón en almíbar</td><td>Directa</td></tr>
+              <tr><td>Miguel’s</td><td>Melocotones en almíbar</td><td>Directa</td></tr>
+              <tr><td>Sol Delight</td><td>Melocotón en almíbar</td><td>Directa</td></tr>
+              <tr><td>Calvo</td><td>Melocotón en almíbar</td><td>Directa</td></tr>
+              <tr><td>Sabrosín Repostería</td><td>Melocotones para repostería</td><td>Directa</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="competitor-box reveal">
+          <h3>Competidores indirectos</h3>
+          <div class="pill-list">
+            <span>Jaleas de otras frutas</span><span>Mermeladas artesanales</span><span>Frutas frescas</span><span>Postres preparados</span><span>Conservas</span><span>Productos gourmet</span>
+          </div>
+          <p>Melocotones Salká Co. no compite solo por precio: compite por identidad local, presentación, calidad, historia y conexión con Salcajá.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="exportacion">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Crecimiento</p>
+          <h2>Mercado y exportación</h2>
+          <p>En su primera etapa, la marca se enfocaría en mercado local y nacional mediante tiendas, ferias, cafeterías, restaurantes, reposterías, redes sociales y tienda en línea.</p>
+        </div>
+        <div class="export-grid">
+          <div class="export-card reveal">
+            <h3>Canales de venta</h3>
+            <ul><li>Tiendas locales</li><li>Ferias artesanales</li><li>Supermercados pequeños</li><li>Cafeterías</li><li>Restaurantes</li><li>Reposterías</li><li>Redes sociales</li><li>Tienda en línea</li></ul>
+          </div>
+          <div class="export-card reveal">
+            <h3>¿Dónde podríamos exportar?</h3>
+            <ul><li>El Salvador</li><li>Honduras</li><li>Nicaragua</li><li>Costa Rica</li><li>México</li><li>Estados Unidos</li></ul>
+          </div>
+          <div class="export-card reveal">
+            <h3>¿Cómo se exportaría?</h3>
+            <p>Como producto procesado y envasado, con mayor duración que la fruta fresca y una marca con valor agregado.</p>
+          </div>
+          <div class="export-card reveal">
+            <h3>Requisitos clave</h3>
+            <ul><li>Registro sanitario</li><li>Etiquetado correcto</li><li>Fecha de vencimiento</li><li>Lote de producción</li><li>Información nutricional</li><li>Envase seguro</li><li>Buenas prácticas</li><li>Documentación comercial</li></ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section alt locations-section" id="ubicaciones">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Nuestras sucursales</p>
+          <h2>Nuestras ubicaciones</h2>
+          <p>Se muestran sucursales simuladas para presentar cómo podría verse la red comercial de Melocotones Salká Co.</p>
+        </div>
+
+        <div class="locations-layout">
+          <div class="map-wrapper">
+            <div id="map"></div>
+          </div>
+
+          <div class="branch-list">
+            <article class="branch-card reveal">
+              <span class="branch-code">01</span>
+              <h3>Sucursal Salcajá, Quetzaltenango</h3>
+              <p>4a Calle 2-18, zona 1, Salcajá.</p>
+              <small>Lunes a sábado · 8:00 a 18:00 · +502 7768 1201</small>
+              <button class="map-focus-button" type="button" data-branch="0">Ver en mapa</button>
+            </article>
+            <article class="branch-card reveal">
+              <span class="branch-code">02</span>
+              <h3>Sucursal Quetzaltenango Centro</h3>
+              <p>12 Avenida 5-40, zona 1, Quetzaltenango.</p>
+              <small>Lunes a domingo · 9:00 a 19:00 · +502 7765 4420</small>
+              <button class="map-focus-button" type="button" data-branch="1">Ver en mapa</button>
+            </article>
+            <article class="branch-card reveal">
+              <span class="branch-code">03</span>
+              <h3>Sucursal Ciudad de Guatemala</h3>
+              <p>Diagonal 6, zona 10, Ciudad de Guatemala.</p>
+              <small>Lunes a sábado · 10:00 a 20:00 · +502 2334 9088</small>
+              <button class="map-focus-button" type="button" data-branch="2">Ver en mapa</button>
+            </article>
+            <article class="branch-card reveal">
+              <span class="branch-code">04</span>
+              <h3>Sucursal Antigua Guatemala</h3>
+              <p>5a Avenida Norte 24, Antigua Guatemala.</p>
+              <small>Lunes a domingo · 9:00 a 18:00 · +502 7832 6510</small>
+              <button class="map-focus-button" type="button" data-branch="3">Ver en mapa</button>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section value-section" id="valor">
+      <div class="container reveal">
+        <p class="eyebrow">Propuesta de valor</p>
+        <h2>Tradición, calidad e identidad local</h2>
+        <p>Melocotones Salká Co. transforma una fruta tradicional en productos modernos, atractivos y útiles para distintos consumidores.</p>
+        <blockquote>No vendemos solo melocotón, vendemos sabor, origen y experiencia.</blockquote>
+      </div>
+    </section>
+
+    <section class="section contact-section" id="contacto">
+      <div class="container split">
+        <div class="reveal">
+          <p class="eyebrow">Contacto</p>
+          <h2>Melocotones Salká Co.</h2>
+          <p>Sabor de Salcajá en cada frasco.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="mailto:hola@salkamelocotones.gt">Contactar</a>
+            <a class="btn btn-outline" href="#" aria-label="Ver redes sociales">Redes sociales</a>
+          </div>
+        </div>
+        <address class="contact-card reveal">
+          <strong>Datos comerciales</strong>
+          <span>melocotones@salka.gt</span>
+          <span>+502 4989 3205</span>
+          <span>Salcajá, Quetzaltenango, Guatemala</span>
+        </address>
+      </div>
+    </section>
+  </main>
+
+  <div class="order-modal" id="orderModal" aria-hidden="true">
+    <div class="order-backdrop" data-close-order></div>
+    <div class="order-dialog" role="dialog" aria-modal="true" aria-labelledby="orderTitle">
+      <button class="modal-close" type="button" aria-label="Cerrar pedido" data-close-order>×</button>
+
+      <div class="order-form-panel">
+        <p class="eyebrow">Pedido demo</p>
+        <h2 id="orderTitle">Hacer pedido</h2>
+        <form class="order-form" id="orderForm">
+          <div class="form-grid">
+            <label>
+              Nombre completo
+              <input type="text" id="customerName" name="customerName" placeholder="Ej. María Fernanda López" required>
+            </label>
+            <label>
+              Teléfono
+              <input type="tel" id="customerPhone" name="customerPhone" placeholder="+502 5555 0000" required>
+            </label>
+            <label>
+              Correo electrónico
+              <input type="email" id="customerEmail" name="customerEmail" placeholder="correo@ejemplo.com" required>
+            </label>
+            <label>
+              Cantidad
+              <input type="number" id="orderQuantity" name="orderQuantity" min="1" max="50" value="1" required>
+            </label>
+            <label class="full">
+              Dirección de entrega
+              <textarea id="customerAddress" name="customerAddress" rows="3" placeholder="Dirección completa para coordinar la entrega" required></textarea>
+            </label>
+            <label class="full">
+              Producto seleccionado
+              <input type="text" id="selectedProduct" name="selectedProduct" readonly>
+            </label>
+          </div>
+
+          <fieldset class="payment-field">
+            <legend>Método de pago</legend>
+            <label><input type="radio" name="paymentMethod" value="PayPal" required> PayPal</label>
+            <label><input type="radio" name="paymentMethod" value="Tarjeta de crédito o débito"> Tarjeta de crédito o débito</label>
+            <label><input type="radio" name="paymentMethod" value="Pago contra entrega"> Pago contra entrega</label>
+          </fieldset>
+
+          <div class="order-total">
+            <span>Total estimado</span>
+            <strong id="liveTotal">Q0.00</strong>
+          </div>
+
+          <button class="btn btn-primary submit-order" type="submit">Confirmar pedido</button>
+        </form>
+      </div>
+
+      <div class="order-summary-panel" id="orderSummary" hidden>
+        <p class="eyebrow">Pedido confirmado</p>
+        <h2>Resumen del pedido</h2>
+        <dl class="summary-list">
+          <div><dt>Nombre del cliente</dt><dd id="summaryName"></dd></div>
+          <div><dt>Producto pedido</dt><dd id="summaryProduct"></dd></div>
+          <div><dt>Cantidad</dt><dd id="summaryQuantity"></dd></div>
+          <div><dt>Dirección de entrega</dt><dd id="summaryAddress"></dd></div>
+          <div><dt>Método de pago</dt><dd id="summaryPayment"></dd></div>
+          <div><dt>Total estimado</dt><dd id="summaryTotal"></dd></div>
+        </dl>
+        <p class="success-message">Pedido registrado correctamente. Nos pondremos en contacto para confirmar la entrega.</p>
+        <button class="btn btn-primary" type="button" data-close-order>Cerrar</button>
+      </div>
+    </div>
+  </div>
+
+  <button class="back-to-top" type="button" aria-label="Volver arriba">↑</button>
+
+  <footer class="footer">
+    <p>© 2026 Melocotones Salká Co. · Marca inspirada en Salcajá, Quetzaltenango.</p>
+  </footer>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+  <script src="js/script.js"></script>
+</body>
+</html>
